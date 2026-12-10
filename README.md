@@ -45,13 +45,12 @@ No build tools or API keys are required. The website consists of HTML, CSS, one 
 
 - Registration link provided by LAK27
 - Exact workshop slot, room and keynote speaker
-- Whether independent CEUR-WS publication will proceed
 
 Do not publish proposed dates, speakers, venue rooms, or submission portals as confirmed until organisers verify them.
 
 ## Publication clarification
 
-LAK27's Companion Proceedings will include **the workshop description only**. Individual accepted papers will **not** be included there. AI-LIT organisers may arrange an independent proceedings volume, subject to a separate process.
+Accepted AI-LIT workshop papers will be published in an open-access volume of CEUR Workshop Proceedings. The LAK27 Companion Proceedings will include the AI-LIT workshop proposal. [CEUR-WS.org](https://ceur-ws.org/)
 
 ## Project continuity
 
