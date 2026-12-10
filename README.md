@@ -36,8 +36,8 @@ No build tools or API keys are required. The website consists of HTML, CSS, one 
 ## Key deadlines
 
 - **28 October 2026:** organiser logistics form and website due to LAK27
-- **11 December 2026, 23:59 AoE** for paper submissions
-- **18 December 2026:** notifications to authors
+- ~~11 December 2026~~ **21 December 2026 at 23:59 AoE** for paper submissions (extended)
+- **29 December 2026** for notifications to authors
 - **17 January 2027:** camera-ready *workshop proposal* deadline
 - **8 March 2027, 13:30–17:00 Recife time** for the half-day in-person workshop
 
