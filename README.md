@@ -3,7 +3,7 @@
 **AI Literacy in Action for Human–AI Collaboration and Agency**
 **Second International Workshop on Advancing AI Literacy with Learning Analytics (AI-LIT)**
 
-This independent public website supports the 17th International Conference on Learning Analytics & Knowledge (LAK27) in Recife, Brazil. AI-LIT takes place on Monday, 8 March 2027, from 13:30 to 17:00 Recife time.
+This independent public website supports the 17th International Conference on Learning Analytics & Knowledge (LAK27) in Recife, Brazil. AI-LIT takes place on 8 or 9 March 2027, with the exact slot to be confirmed.
 
 ## Website
 
@@ -39,13 +39,12 @@ No build tools or API keys are required. The website consists of HTML, CSS, one 
 - ~~11 December 2026~~ **21 December 2026 at 23:59 AoE** for paper submissions (extended)
 - **29 December 2026** for notifications to authors
 - **17 January 2027:** camera-ready *workshop proposal* deadline
-- **8 March 2027, 13:30–17:00 Recife time** for the half-day in-person workshop
+- **8 or 9 March 2027** for the half-day in-person workshop
 
 ## Outstanding content to confirm
 
 - Registration link provided by LAK27
-- Submission platform for the AI-LIT call
-- Workshop room and keynote speaker
+- Exact workshop slot, room and keynote speaker
 - Whether independent CEUR-WS publication will proceed
 
 Do not publish proposed dates, speakers, venue rooms, or submission portals as confirmed until organisers verify them.
