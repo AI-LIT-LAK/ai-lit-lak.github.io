@@ -44,7 +44,7 @@ No build tools or API keys are required. The website consists of HTML, CSS, one 
 ## Outstanding content to confirm
 
 - Registration link provided by LAK27
-- Submission platform and paper length / template for the AI-LIT call
+- Submission platform for the AI-LIT call
 - Workshop room and keynote speaker
 - Whether independent CEUR-WS publication will proceed
 
