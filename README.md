@@ -39,6 +39,7 @@ No build tools or API keys are required. The website consists of HTML, CSS, one 
 - ~~11 December 2026~~ **21 December 2026 at 23:59 AoE** for paper submissions (extended)
 - **29 December 2026** for notifications to authors
 - **17 January 2027:** camera-ready *workshop proposal* deadline
+- **29 January 2027 at 23:59 AoE** for camera-ready workshop papers
 - **8 or 9 March 2027** for the half-day in-person workshop
 
 ## Outstanding content to confirm
